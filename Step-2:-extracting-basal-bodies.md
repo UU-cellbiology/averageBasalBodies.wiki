@@ -1,0 +1,1 @@
+For this step, make sure that you have [GNU Octave](https://octave.org/) on the PC and the [BigTrace plugin version >= 0.3.9](https://github.com/UU-cellbiology/Correlescence/releases/) is installed on your FIJI.
