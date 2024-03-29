@@ -31,9 +31,9 @@ click "OK" and the dialog will be closed.
     * _Curve thickness_ to _Use ROI settings_;
     * _Line becomes output axis_ to _Z_;
     * _Output_ to _save as TIF_;   
-
 ![Straignten](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/36a10d00-6d5c-480e-8fb3-c39319c2eb47)   
-9. Click "OK" and select the **_s2_extracted_** folder.   
+
+9. Click "OK" and select the **_s2_extracted_** folder.
 10. Wait for BigTrace to finish extracting ROIs, it may take some time (see the progress bar in the bottom of the BigTrace panel). You can close plugin in the end.   
 
 ## output 
