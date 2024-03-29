@@ -12,4 +12,5 @@ Macros and specific workflow steps require the following plugins to be installed
 * [BigTrace](https://github.com/ekatrukha/BigTrace) >= version 0.3.9
 * [RegisterNDFFT](https://github.com/ekatrukha/RegisterNDFFT) >=0.0.4
 
-For the optional initial automatic ROIs detection at [[Step 0: auto ROIs generation]], we use [multi-template matching plugin](https://imagej.net/plugins/multi-template-matching). 
+For the optional initial automatic ROIs detection at [[Step 0: auto ROIs generation]],  
+we gonna need [multi-template matching plugin](https://imagej.net/plugins/multi-template-matching#installation) (see the link, it also requires IJ-OpenCV update site). 
