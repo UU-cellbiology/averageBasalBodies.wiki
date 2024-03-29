@@ -26,7 +26,7 @@ and this is a **bad** slice selection:
 8. Run _s0_rename_ROIs_set_position.ijm_ macro (in the **code** folder). It will ask you to provide the slice number (from the step 2-3).
 9. Now all ROIs' names in the ROI manager should be in the number format and positioned at the proper slice. Select all ROIs in ROI manager and save them on disk as zip file. We are going to use them in the next step.
 
-Next: 
+Next is [[Step 1: detecting basal bodies (BB) in 3D]] 
 
 
 
