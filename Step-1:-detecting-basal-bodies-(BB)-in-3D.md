@@ -1,16 +1,27 @@
-0) Make sure that the [Correlescence plugin version >= 0.0.7](https://github.com/UU-cellbiology/Correlescence/releases/) is installed on your FIJI.
-1) Open a tiff file with basal bodies in ImageJ. It is recommended to remove channels that are not going to be used. For now, BigTrace (required for the later stage) can work only with 3 channels maximum.
-2) Draw ROIs (of any type) at basal bodies (BB) locations at corresponding slices positions and add them to the ROI Manager. The center of the ROI should approximately overlap with the center of BB. It is recommended to save the whole list of ROIs from ROI Manager to a disk.
-3) Run <b><i>detect_BB_BigTrace_single_YYYYMMDD.ijm</i></b> macro, a parameter dialog will appear, where we need to specify:   
-   <img src="https://github.com/UU-cellbiology/extractBasalBodies/blob/main/pictures/detect_dialog.png?raw=true" />
-  - <i>Channel for detection</i> = number of the channel with total (panExM) stain;
-  - <i>SD of the ring</i> = standard deviation of the Gaussian, fitted to the cross-section of BB ring;
-  - <i>Maximum diameter</i> = of BB ring;
-  - <i>Diameter step</i> = with which precision to determine a diameter;
-  - If you select "Generate XY/XZ max proj", corresponding projections will be generated and saved as TIFF files in '<i>detectedXY</i>' and '<i>detectedXZ</i>' folders.
-  - Option "Show detection (in overlay)" will add to the original image ROI circles at the detected BB positions. If you re-save original image, detections will be stored.
-  - Option "Show diameter vs Z plots?" will generate windows showing detected BB diameter vs z-position plots. There would be as many windows and you have ROIs.
-After clicking OK, a dialog with the choice of output storage folder will appear.
+First, for this step, ,ake sure that the [Correlescence plugin version >= 0.0.7](https://github.com/UU-cellbiology/Correlescence/releases/) is installed on your FIJI.
 
-<b>OUTPUT:</b>    
-In the storage folder (specified in the last step), the macro will make '<i>detected</i>' folder, where it will store tiffs with detected BBs and cvs files with coordinates of BB central axis in 3D. Filenames are the same as ROIs names.
+
+1) Start Fiji and open a tiff file with basal bodies in ImageJ. It is recommended to remove channels that are not going to be used. For now, BigTrace (required for the later stage) can work only with 3 channels maximum.
+2) Draw ROIs (of any type, preferably rectangular) at basal bodies (BB) locations at corresponding slices positions and add them to the ROI Manager. The center of the ROI should approximately overlap with the center of BB. It is recommended to save the whole list of ROIs from ROI Manager to a disk. Alternatively, you can generate them at [[Step 0: auto ROIs generation]].   
+![rois](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/76ad4f22-3dc3-450c-a246-62ba8143800f)   
+
+
+3) Run **code**/<b><i>s1_extract_BB_BigTrace_single.ijm</i></b> macro, a parameter dialog will appear, where we need to specify:  
+![s1_params](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/c72f8133-3e3b-4c34-82fc-ae9aacbb2412)
+
+   - <i>Channel for detection</i> = number of the channel with total (panExM) stain;
+   - <i>SD of the ring</i> = standard deviation of the Gaussian function, fitted to the cross-section of BB ring;
+   - <i>Maximum diameter</i> = of BB ring in micrometers;
+   - <i>Diameter step</i> = with which step/precision to determine a diameter of the ring (in micrometers);
+   - If you select _"Extract stacks?"_, the macro will save corresponding detected BB volumes. It is not necessary for the next steps, but could be nice to examine sometimes;
+   - If you select _"Generate XY/XZ max proj"_, corresponding projections of BB volumes will be generated and saved as TIFF files in '<i>detectedXY</i>' and '<i>detectedXZ</i>' folders.
+   - Option _"Show detection (in overlay)"_ will add to the original image ROI circles at the detected BB positions. If you re-save the original image, these circles of detection will be stored (recommended).
+
+After clicking OK, a dialog with the choice of output storage folder will appear. Please select the top **data** folder, as described on [[files and folders structure]] page.
+
+## output 
+   
+In the **data** folder (specified in the last step), the macro will create '<i>s1_detected</i>' subfolder,  
+where it will store .csv files with coordinates of BB central axis in 3D, required for the next step.  
+Filenames would be the same as ROIs names.  
+If you selected to save extracted stacks or XY/XZ projections, they will appear in the same subfolder.  
