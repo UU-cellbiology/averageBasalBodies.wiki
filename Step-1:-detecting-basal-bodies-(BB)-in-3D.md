@@ -27,10 +27,11 @@ Sometimes some errors may appear in the _Console_ log window, they can be ignore
 In the **data** folder (specified in the last step), the macro will create '<i>s1_detected</i>' subfolder,  
 where it will store .csv files with coordinates of BB central axis in 3D, required for the next step.  
 Filenames would be the same as ROIs names.  
+  
 It could be that for some ROIs BB were not detected, check the end of the corresponding generated log file (in _logs_ subfolder).   
 If you selected to save extracted stacks or XY/XZ projections, they will appear in the same subfolder. They can be inspected individually or using [UnequalTiffsMontageConcatenate](https://github.com/ekatrukha/UnequalTiffsMontageConcatenate) plugin.   
 
 If you opted for "_Show detection_", in the initial file circular ROIs should appear in overlay at places/depths of detection. If you re-save this file as tif, they will be stored.  
 ![detections](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/32b41f0d-8c2b-4a71-b3a3-498035b5de56)
 
-
+Next is [[Step 2: extracting basal bodies]].
