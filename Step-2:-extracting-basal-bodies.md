@@ -33,6 +33,13 @@ click "OK" and the dialog will be closed.
     * _Output_ to _save as TIF_;   
 
 ![Straignten](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/36a10d00-6d5c-480e-8fb3-c39319c2eb47)   
-9. Click "OK" and select the **_s2_extracted_** folder.
-10. Wait for BigTrace to finish extracting ROIs, it may take some time.
+9. Click "OK" and select the **_s2_extracted_** folder.   
+10. Wait for BigTrace to finish extracting ROIs, it may take some time (see the progress bar in the bottom of the BigTrace panel). You can close plugin in the end.   
 
+## output 
+
+A set of tif files should appear in the **_s2_extracted_** folder with names in the format of _ROINAME_straight.tif_.  
+You can make XY XZ maximum intensity projections of these volumes using **code**/_generate_xy_xz_proj.ijm_ macro.  
+Again, these files or max projections can be inspected individually or using [UnequalTiffsMontageConcatenate](https://github.com/ekatrukha/UnequalTiffsMontageConcatenate) plugin.   
+
+Next step coming soon...
