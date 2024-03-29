@@ -17,11 +17,18 @@ First, for this step, ,ake sure that the [Correlescence plugin version >= 0.0.7]
    - If you select _"Generate XY/XZ max proj"_, corresponding projections of BB volumes will be generated and saved as TIFF files in '<i>detectedXY</i>' and '<i>detectedXZ</i>' folders.
    - Option _"Show detection (in overlay)"_ will add to the original image ROI circles at the detected BB positions. If you re-save the original image, these circles of detection will be stored (recommended).
 
-After clicking OK, a dialog with the choice of output storage folder will appear. Please select the top **data** folder, as described on [[files and folders structure]] page.
+After clicking OK, a dialog with the choice of output storage folder will appear. Please select the top **data** folder, as described on [[files and folders structure]] page.  
+
+**NB:** While this macro is running, it is a good idea to 'leave Fiji and PC alone', i.e. do not perform any other tasks, since it will break the execution of the macro.   
+Sometimes some errors may appear in the _Console_ log window, they can be ignored, the data will be saved.  
 
 ## output 
    
 In the **data** folder (specified in the last step), the macro will create '<i>s1_detected</i>' subfolder,  
 where it will store .csv files with coordinates of BB central axis in 3D, required for the next step.  
 Filenames would be the same as ROIs names.  
-If you selected to save extracted stacks or XY/XZ projections, they will appear in the same subfolder.  
+It could be that for some ROIs BB were not detected, check the end of the corresponding generated log file (in _logs_ subfolder).   
+If you selected to save extracted stacks or XY/XZ projections, they will appear in the same subfolder. 
+If you opted for "_Show detection_", in the initial file circular ROIs should appear in overlay at places/depths of detection. If you re-save this file as tif, they will be stored.  
+
+
