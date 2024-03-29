@@ -4,7 +4,7 @@ To run the whole workflow, first you need to install:
 * [Fiji](https://fiji.sc/)
 * [GNU Octave](https://octave.org/)
 
-## necessary Fiji plugins
+## Fiji plugins
 
 Macros and specific workflow steps require the following plugins to be installed: 
 
@@ -12,3 +12,4 @@ Macros and specific workflow steps require the following plugins to be installed
 * [BigTrace](https://github.com/ekatrukha/BigTrace) >= version 0.3.9
 * [RegisterNDFFT](https://github.com/ekatrukha/RegisterNDFFT) >=0.0.4
 
+For the optional initial automatic ROIs detection at [[Step 0: auto ROIs generation]], we use [multi-template matching plugin](https://imagej.net/plugins/multi-template-matching). 
