@@ -1,4 +1,4 @@
-First, for this step, ,ake sure that the [Correlescence plugin version >= 0.0.7](https://github.com/UU-cellbiology/Correlescence/releases/) is installed on your FIJI.
+First, for this step, make sure that the [Correlescence plugin version >= 0.0.7](https://github.com/UU-cellbiology/Correlescence/releases/) is installed on your FIJI.
 
 
 1) Start Fiji and open a tiff file with basal bodies in ImageJ. It is recommended to remove channels that are not going to be used. For now, BigTrace (required for the later stage) can work only with 3 channels maximum.
