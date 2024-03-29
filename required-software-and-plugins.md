@@ -4,7 +4,7 @@ To run the whole workflow, first you need to install:
 * [Fiji](https://fiji.sc/)
 * [GNU Octave](https://octave.org/)
 
-## Necessary Fiji plugins
+## necessary Fiji plugins
 
 Macros and specific workflow steps require the following plugins to be installed: 
 
