@@ -23,5 +23,6 @@ Usually, it is [pan-ExM](https://www.nature.com/articles/s41467-020-17523-8) cha
 * [[Step 0: auto ROIs generation]]
 * [[Step 1: detecting basal bodies (BB) in 3D]] 
 * [[Step 2: extracting basal bodies]]
+* [[Step 3: finding orientation (basal foot)]]
 
 
