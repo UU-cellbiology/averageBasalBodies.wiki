@@ -42,4 +42,4 @@ A set of tif files should appear in the **_s2_extracted_** folder with names in 
 You can make XY XZ maximum intensity projections of these volumes using **code**/_generate_xy_xz_proj.ijm_ macro.  
 Again, these files or max projections can be inspected individually or using [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) plugin.   
 
-Next step coming soon...
+Next step is [[Step-3:-finding-orientation-(basal-foot)]]
