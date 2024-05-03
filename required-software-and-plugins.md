@@ -13,7 +13,5 @@ Macros and specific workflow steps require the following plugins to be installed
 * [RegisterNDFFT](https://github.com/ekatrukha/RegisterNDFFT) >=0.0.4
 * [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) >=0.1.0 for inspection of tiff files
 
-For the inspection of multiple generated TI
-
 For the optional initial automatic ROIs detection at [[Step 0: auto ROIs generation]],  
 we gonna need [multi-template matching plugin](https://imagej.net/plugins/multi-template-matching#installation) (see the link, it also requires IJ-OpenCV update site). 
