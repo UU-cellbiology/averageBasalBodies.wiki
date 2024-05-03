@@ -40,6 +40,6 @@ click "OK" and the dialog will be closed.
 
 A set of tif files should appear in the **_s2_extracted_** folder with names in the format of _ROINAME_straight.tif_.  
 You can make XY XZ maximum intensity projections of these volumes using **code**/_generate_xy_xz_proj.ijm_ macro.  
-Again, these files or max projections can be inspected individually or using [UnequalTiffsMontageConcatenate](https://github.com/ekatrukha/UnequalTiffsMontageConcatenate) plugin.   
+Again, these files or max projections can be inspected individually or using [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) plugin.   
 
 Next step coming soon...
