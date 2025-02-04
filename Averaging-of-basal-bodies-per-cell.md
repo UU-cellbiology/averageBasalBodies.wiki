@@ -1,17 +1,63 @@
 This first part of the workflow calculates    
 averages of basal bodies per volume (cell). 
 
-For this part, we would need the contents of part1_cells_processing folder.  
+For this part, we would need the contents of [part1_cells_processing](https://github.com/UU-cellbiology/extractBasalBodies/tree/main/part1_cells_processing) folder.  
+Please download all macro files and store them in some folder on a hard drive.    
 It consists of multiple macros that supposed to run one after another  
-(their filenames have prefixes `s1_..`, `s2...`, etc), performing a sequence of steps.  
+(their filenames have prefixes `s1_..`, `s2_...`, etc), performing a sequence of steps.  
 
 There are two ways to run this part:
-* batch processing of many folders with all steps at once;  
+* batch processing of many folders (images) with all steps at once;  
 * running individual steps (macros) at individual image files. 
 
 We are going to start with 
 ## Batch processing
+There is a special requirement on how the input data  
+should be organized.  
+### input folder structure
+You need to make the following folder structure:  
+```md
+all_data_folder
+├── proteinName1_proteinName2_decov_001
+│   ├── CellStackAnyNameXYZ.tif
+│   └── RoiSetAnyName.zip
+├── proteinName1_proteinName2_decov_003
+│   ├── CellStackAnyNameXYZ.tif
+│   └── RoiSetAnyName.zip
+├── proteinName3_decov_001
+│   ├── CellStackAnyNameXYZ.tif
+│   └── RoiSetAnyName.zip
+...
+``` 
+* First of all, it is important that there are **no spaces** in all folder names and filenames.  
+Please substitute them with underscores.
+* The main `all_data_folder` (can have any name) should contain one folder per image (Z-stack).  
+* Inside this folder should be only two files: 
+   * TIF file with the multichannel Z-stack (any filename); 
+   * ZIP file with the corresponding ROIs exported from FIJI (any filename, see more info below).   
+* It is assumed that the reference "total protein" channel is always the last channel in the TIF file.   
+* The TIF file itself can have 2, 3 or 4 channels. 
+In case of 4 channels, channel 3 is going to be ignored. 
+* The folder containing TIF and ROIs should have name in the format of
+   * `proteinName1_proteinName2_decov_00N` for 2 protein stainings, corresponding to channels 1 and 2;
+   * `proteinName3_decov_00N` for a single protein staining, corresponding to channels 1.
+* so protein names should be written without gaps and separated by underscores.  
+You need to add `_decov_00N` suffix in the end, where N could be any number.
 
+**NB:** It is assumed that the TIF files have the same voxel size/calibration  
+and it is specified in the properties   (_Fiji->Image->Properties..._)
+
+### initial ROIs per file
+
+For each Z-stack there should be a ZIP file containing multiple ROIs,  
+exported from FIJI's ROI Manager.   
+The ROI type could be circle or rectangle, with its center  
+approximately aligning with a center of a basal body at an arbitrary z-plane.  
+It is important that the ROI is assigned to the specific z-plane.  
+ROI selection can be performed manually or  
+using [[(part 1) Step 0: auto ROIs generation]] procedure (faster and preferrable).
+
+### run batch processing
 Drag and drop main `batch_many_folders_.ijm` macro to FIJI and press  
 `Run` in the newly opened Script editor.  
 This macro will execute all other macros in the folder   
@@ -23,7 +69,7 @@ of the workflow, it is **important**.
 
 
 ### Workflow description
-* [[Step 0: auto ROIs generation]]
+* [[(part 1) Step 0: auto ROIs generation]]
 * [[Step 1: detecting basal bodies (BB) in 3D]] 
 * [[Step 2: extracting basal bodies]]
 * [[Step 3: finding orientation (basal foot)]]
