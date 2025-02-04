@@ -1,5 +1,4 @@
-This first part of the workflow calculates    
-averages of basal bodies per volume (cell). 
+This first part of the workflow calculates averages of basal bodies per volume (cell). 
 
 For this part, we would need the contents of [part1_cells_processing](https://github.com/UU-cellbiology/extractBasalBodies/tree/main/part1_cells_processing) folder.  
 Please download all macro files and store them in some folder on a hard drive.    
@@ -12,8 +11,7 @@ There are two ways to run this part:
 
 We are going to start with 
 # Batch processing
-There is a special requirement on how the input data  
-should be organized.  
+There is a special requirement on how the input data should be organized.  
 ### input folder structure
 You need to make the following folder structure:  
 ```md
@@ -44,16 +42,15 @@ In case of 4 channels, channel 3 is going to be ignored.
 * so protein names should be written without gaps and separated by underscores.  
 You need to add `_decov_00N` suffix in the end, where N could be any number.
 
-**NB:** It is assumed that the TIF files have the same voxel size/calibration  
-and it is specified in the properties   (_Fiji->Image->Properties..._)
+**NB:** It is assumed that the TIF files have the same voxel size/calibration and it is specified in the properties   (_Fiji->Image->Properties..._)
 
 ## initial ROIs per file
 
 For each Z-stack there should be a ZIP file containing multiple ROIs, exported from FIJI's ROI Manager.   
 The ROI type could be circle or rectangle, with its center  
-approximately aligning with a center of a basal body at an arbitrary z-plane.  
+approximately aligning with a center of a basal body at the selected z-plane.  
 It is important that the ROI is assigned to the specific z-plane.  
-ROI selection can be performed manually or using [[(part 1) Step 0: auto ROIs generation]] procedure (faster and preferrable).
+ROIs creation can be performed manually or using [[(part 1) Step 0: auto ROIs generation]] procedure (faster and preferrable).
 
 ## run batch processing
 Drag and drop main `batch_many_folders_.ijm` macro to FIJI and press `Run` in the newly opened Script editor.  
