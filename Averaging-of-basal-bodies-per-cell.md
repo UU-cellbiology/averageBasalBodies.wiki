@@ -1,4 +1,4 @@
-This first step of the workflow calculates    
+This first part of the workflow calculates    
 averages of basal bodies per volume (cell).  
 
 Please, read about organization of [[files and folders structure]] 
