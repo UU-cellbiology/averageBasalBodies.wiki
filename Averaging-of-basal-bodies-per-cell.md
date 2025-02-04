@@ -10,7 +10,7 @@ There are two ways to run this part:
 * running individual steps (macros) at individual image files. 
 
 We are going to start with 
-# Batch processing
+## Batch processing
 There is a special requirement on how the input data should be organized.  
 ### input folder structure
 You need to make the following folder structure:  
@@ -44,7 +44,7 @@ You need to add `_decov_00N` suffix in the end, where N could be any number.
 
 **NB:** It is assumed that the TIF files have the same voxel size/calibration and it is specified in the properties   (_Fiji->Image->Properties..._)
 
-## initial ROIs per file
+### initial ROIs per file
 
 For each Z-stack there should be a ZIP file containing multiple ROIs, exported from FIJI's ROI Manager.   
 The ROI type could be circle or rectangle, with its center  
@@ -52,7 +52,7 @@ approximately aligning with a center of a basal body at the selected z-plane.
 It is important that the ROI is assigned to the specific z-plane.  
 ROIs creation can be performed manually or using [[(part 1) Step 0: auto ROIs generation]] procedure (faster and preferrable).
 
-## run batch processing
+### run batch processing
 Drag and drop main `batch_many_folders_.ijm` macro to FIJI and press `Run` in the newly opened Script editor.  
 This macro will execute all other macros in the folder in a proper order and generate final averages.   
 First, a dialog with the analysis parameters should appear (see below).  
