@@ -60,9 +60,11 @@ Next, a folder chooser dialog will prompt you to select the main `all_data_folde
 Next, another folder chooser dialog will ask for the folder with code/macro (`part1_cells_processing`) 
 location on the hard drive.   
 
+Alternatively to batch processing, one can perform
 
-### Workflow description
+## Individual steps analysis/description
+
 * [[(part 1) Step 0: auto ROIs generation]]
-* [[Step 1: detecting basal bodies (BB) in 3D]] 
-* [[Step 2: extracting basal bodies]]
-* [[Step 3: finding orientation (basal foot)]]
+* [[(part 1) Step 1: detecting basal bodies (BB) in 3D]] 
+* [[(part 1) Step 2: extracting basal bodies]]
+* [[(part 1) Step 3: finding orientation (basal foot)]]
