@@ -55,7 +55,9 @@ ROIs creation can be performed manually or using [[(part 1) Step 0: auto ROIs ge
 ### run batch processing
 Drag and drop main `batch_many_folders_.ijm` macro to FIJI and press `Run` in the newly opened Script editor.  
 This macro will execute all other macros in the folder in a proper order and generate final averages.   
-First, a dialog with the analysis parameters should appear (see below).  
+First, a dialog with the analysis parameters should appear.
+These are the values we used in our publications. If you want to adjust them for your dataset,  
+the description of parameters is provided at [[(part 1) Processing parameters]] page.    
 Next, a folder chooser dialog will prompt you to select the main `all_data_folder` location.  
 Next, another folder chooser dialog will ask for the folder with code/macro (`part1_cells_processing`) 
 location on the hard drive.   
