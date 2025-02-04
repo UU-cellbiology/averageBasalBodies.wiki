@@ -25,9 +25,9 @@ Prior to analysis a deconvolution was performed.
 ### Workflow parts
 
 The whole workflow is split into three parts: 
-1) [[Averaging of basal bodies per cell]];
-2) Normalization (rescaling) of averages among cell; 
-3) [[Quantification of proteins localizations]]. 
+1) [[Averaging of basal bodies per cell]]
+2) [[Normalization (rescaling) of averages among cell]]
+3) [[Quantification of proteins localizations]]
 
 
 
