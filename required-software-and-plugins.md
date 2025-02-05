@@ -13,6 +13,6 @@ Macros require the following plugins to be installed:
 * [FeatureJ](https://imagescience.org/meijering/software/featurej/) version 2.0.0
 * [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) version >= 0.1.0 (optional, for the inspection of tiff files)
 
-For the optional initial automatic ROIs detection at [[Step 0: auto ROIs generation]],  
+For the optional initial automatic ROIs detection at [(part 1) Step 0: auto ROIs generation]],  
 we gonna need [multi-template matching plugin](https://imagej.net/plugins/multi-template-matching#installation)  
 (see installation instructions via the link, it requires _IJ-OpenCV_ update site). 
