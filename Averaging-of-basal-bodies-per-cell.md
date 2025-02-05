@@ -2,7 +2,7 @@ This first part of the workflow calculates averages of basal bodies per volume (
 
 For this part, we would need the contents of [part1_cells_processing](https://github.com/UU-cellbiology/extractBasalBodies/tree/main/part1_cells_processing) folder.  
 Please download all macro files and store them in some folder on a hard drive.    
-It consists of multiple macros that supposed to run one after another  
+It consists of multiple macros that are supposed to run one after another  
 (their filenames have prefixes `s1_..`, `s2_...`, etc), performing a sequence of steps.  
 
 There are two ways to run this part:
@@ -34,9 +34,9 @@ Please substitute them with underscores.
    * TIF file with the multichannel Z-stack (any filename); 
    * ZIP file with the corresponding ROIs exported from FIJI (any filename, see more info below).   
 * It is assumed that the reference "total protein" channel is always the last channel in the TIF file.   
-* The TIF file itself can have 2, 3 or 4 channels. 
-In case of 4 channels, channel 3 is going to be ignored. 
-* The folder containing TIF and ROIs should have name in the format of
+* The TIF file itself can have 2, 3, or 4 channels. 
+In the case of 4 channels, channel 3 is going to be ignored. 
+* The folder containing TIF and ROIs should have a name in the format of
    * `proteinName1_proteinName2_decov_00N` for 2 protein stainings, corresponding to channels 1 and 2;
    * `proteinName3_decov_00N` for a single protein staining, corresponding to channels 1.
 * so protein names should be written without gaps and separated by underscores.  
@@ -46,22 +46,55 @@ You need to add `_decov_00N` suffix in the end, where N could be any number.
 
 ### initial ROIs per file
 
-For each Z-stack there should be a ZIP file containing multiple ROIs, exported from FIJI's ROI Manager.   
-The ROI type could be circle or rectangle, with its center  
-approximately aligning with a center of a basal body at the selected z-plane.  
+For each Z-stack, there should be a ZIP file containing multiple ROIs, exported from FIJI's ROI Manager.   
+The ROI type could be a circle or rectangle, with its center  
+approximately aligning with the center of a basal body at the selected z-plane.  
 It is important that the ROI is assigned to the specific z-plane.  
-ROIs creation can be performed manually or using [[(part 1) Step 0: auto ROIs generation]] procedure (faster and preferrable).
+ROIs creation can be performed manually or using [[(part 1) Step 0: auto ROIs generation]] procedure (faster and preferable).
 
 ### run batch processing
-Drag and drop main `batch_many_folders_.ijm` macro to FIJI and press `Run` in the newly opened Script editor.  
-This macro will execute all other macros in the folder in a proper order and generate final averages.   
+Drag and drop the main `batch_many_folders_.ijm` macro to FIJI and press `Run` in the newly opened Script editor.  
+This macro will execute all other macros in the folder in proper order and generate final averages.   
 First, a dialog with the analysis parameters should appear.
 These are the values we used in our publications. If you want to adjust them for your dataset,  
 the description of parameters is provided at [[(part 1) Processing parameters]] page.    
 Next, a folder chooser dialog will prompt you to select the main `all_data_folder` location.  
 Next, another folder chooser dialog will ask for the folder with code/macro (`part1_cells_processing`) 
 location on the hard drive.   
+It can take considerable time to run an analysis (around one hour per z-stack or so).  
+It is not recommended to use the PC during the run, since you can break the process.  
+During execution, some errors may appear in the Console window, but they can be ignored.  
+If analysis continues to run, it should be ok :)   
 
+### output
+
+The output of the process will be located in the same folder.  
+Upon successful run the structure of the `all_data_folder` should look like:   
+```md
+all_data_folder
+├── proteinName1_proteinName2_decov_001
+│   ├── s1_detected
+│   │   ├── 01.csv
+│   │   └── ...
+│   ├── s2_extracted
+│   │   ├── 01_straight.tif
+│   │   └── ...
+│   ├── s3_rotated_XY2
+│   │   ├── detected
+│   │   ├── 01.tif
+│   │   └── ...
+│   ├── s3_rotated_XY2_avg
+│   │   ├── intermediate
+│   │   ├── registered
+│   │   ├── proteinName1_proteinName2_decov_001_XY2_final_avg_4.tif
+│   │   ├── proteinName1_proteinName2_decov_001_XY2_final_avg_4_diam.csv
+│   │   └── ...
+│   ├── CellStackAnyNameXYZ.tif
+│   └── RoiSetAnyName.zip
+├── proteinName1_proteinName2_decov_003
+│   ├── s1_detected
+...
+``` 
 Alternatively to batch processing, one can perform
 
 ## Individual steps analysis/description
