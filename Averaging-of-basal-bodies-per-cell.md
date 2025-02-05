@@ -73,6 +73,9 @@ Upon successful run the structure of the `all_data_folder` should look like:
 ```md
 all_data_folder
 ├── proteinName1_proteinName2_decov_001
+│   ├── logs
+│   │   ├── 20240715123837_log_s1_detect_BB_macro.txt
+│   │   └── ...
 │   ├── s1_detected
 │   │   ├── 01.csv
 │   │   └── ...
