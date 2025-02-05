@@ -68,8 +68,8 @@ If analysis continues to run, it should be ok :)
 
 ### output
 
-The output of the process will be located in the same folder.  
-Upon successful run the structure of the `all_data_folder` should look like:   
+The output of the workflow for each file is stored in the same folder.  
+Upon successful completion, the structure of the `all_data_folder` should look like this:   
 ```md
 all_data_folder
 ├── proteinName1_proteinName2_decov_001
