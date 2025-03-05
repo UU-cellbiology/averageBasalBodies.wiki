@@ -2,7 +2,7 @@ First, for this step, make sure that the [Correlescence plugin version >= 0.0.7]
 
 
 1) Start Fiji and open a tiff file with basal bodies in ImageJ. It is recommended to remove channels that are not going to be used. For now, BigTrace (required for the later stage) can work only with 3 channels maximum.
-2) Draw ROIs (of any type, preferably rectangular) at basal bodies (BB) locations at corresponding slices positions and add them to the ROI Manager. The center of the ROI should approximately overlap with the center of BB. It is recommended to save the whole list of ROIs from ROI Manager to a disk. Alternatively, you can generate them at [[Step 0: auto ROIs generation]].   
+2) Draw ROIs (of any type, preferably rectangular) at basal bodies (BB) locations at corresponding slice position and add them to the ROI Manager. The center of the ROI should approximately overlap with the center of BB. It is recommended to save the whole list of ROIs from ROI Manager to a disk. Alternatively, you can generate them at [[(part 1) Step 0: auto ROIs generation]].   
 ![rois](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/76ad4f22-3dc3-450c-a246-62ba8143800f)   
 
 
