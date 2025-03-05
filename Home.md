@@ -18,7 +18,7 @@ The input data represents multi-channel volumetric images of apical part of resp
 They are stained for the "total protein" and proteins of interest and expanded using ExM.  
 The [pan-ExM](https://www.nature.com/articles/s41467-020-17523-8) channel ("total protein" NHS staining) is used as a reference registration channel.   
 It is assumed that all data has the same voxel size.   
-Prior to analysis a deconvolution was performed.  
+For our data, prior to analysis, a deconvolution was performed (but it is optional).  
 
 ### Workflow parts
 
