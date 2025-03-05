@@ -26,7 +26,7 @@ and this is a **bad** slice selection:
 8. Run `s0_rename_ROIs_set_position.ijm` macro (in the [part1_cells_processing](https://github.com/UU-cellbiology/extractBasalBodies/tree/main/part1_cells_processing) folder). It will ask you to provide the slice number (from the step 2-3).
 9. Now all ROIs' names in the ROI manager should be in the number format and positioned at the proper slice. Select all ROIs in ROI manager and save them on disk as zip file. We are going to use them in the next step.
 
-Next is [[Step 1: detecting basal bodies (BB) in 3D]] 
+Next is [[(part 1) Step 1: detecting basal bodies (BB) in 3D]] 
 
 
 
