@@ -29,13 +29,13 @@ all_data_folder
 ``` 
 * First of all, it is important that there are **no spaces** in all folder names and filenames.  
 Please substitute them with underscores.
-* The main `all_data_folder` (can have any name) should contain one folder per image (Z-stack).  
+* The main `all_data_folder` (can have any name) contains multiple folders. Each folder corresponds to a single image (Z-stack).  
 * Inside this folder should be only two files: 
    * TIF file with the multichannel Z-stack (any filename); 
    * ZIP file with the corresponding ROIs exported from FIJI (any filename, see more info below).   
 * It is assumed that the reference "total protein" channel is always the last channel in the TIF file.   
 * The TIF file itself can have 2, 3, or 4 channels. 
-In the case of 4 channels, channel 3 is going to be ignored. 
+In the case of 4 channels, channel #3 is going to be ignored. 
 * The folder containing TIF and ROIs should have a name in the format of
    * `proteinName1_proteinName2_decov_00N` for 2 protein stainings, corresponding to channels 1 and 2;
    * `proteinName3_decov_00N` for a single protein staining, corresponding to channels 1.
@@ -48,7 +48,7 @@ You need to add `_decov_00N` suffix in the end, where N could be any number.
 
 For each Z-stack, there should be a ZIP file containing multiple ROIs, exported from FIJI's ROI Manager.   
 The ROI type could be a circle or rectangle, with its center  
-approximately aligning with the center of a basal body at the selected z-plane.  
+approximately aligning with the center of a basal body at an arbitrarily selected z-plane.  
 It is important that the ROI is assigned to the specific z-plane.  
 ROIs creation can be performed manually or using [[(part 1) Step 0: auto ROIs generation]] procedure (faster and preferable).
 
@@ -95,6 +95,7 @@ all_data_folder
 │   ├── CellStackAnyNameXYZ.tif
 │   └── RoiSetAnyName.zip
 ├── proteinName1_proteinName2_decov_003
+│   ├── logs
 │   ├── s1_detected
 ...
 ``` 
