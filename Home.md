@@ -20,7 +20,7 @@ The [pan-ExM](https://www.nature.com/articles/s41467-020-17523-8) channel ("tota
 It is assumed that all data has the same voxel size.   
 For our data, prior to analysis, a deconvolution was performed (but it is optional).  
 
-### Workflow parts
+### Workflow
 
 The whole workflow is split into three parts: 
 1) [[Averaging of basal bodies per cell]]
