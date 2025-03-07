@@ -6,15 +6,10 @@ First, for this step, make sure that the [Correlescence plugin version >= 0.0.7]
 ![rois](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/76ad4f22-3dc3-450c-a246-62ba8143800f)   
 
 
-3) Run **code**/<b><i>s1_extract_BB_BigTrace_single.ijm</i></b> macro, a parameter dialog will appear, where we need to specify:  
-![s1_params](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/c72f8133-3e3b-4c34-82fc-ae9aacbb2412)
-
-   - <i>Channel for detection</i> = number of the channel with total (panExM) stain;
-   - <i>SD of the ring</i> = standard deviation of the Gaussian function, fitted to the cross-section of BB ring;
-   - <i>Maximum diameter</i> = of BB ring in micrometers;
-   - <i>Diameter step</i> = with which step/precision to determine a diameter of the ring (in micrometers);
-   - If you select _"Extract stacks?"_, the macro will save corresponding detected BB volumes. It is not necessary for the next steps, but could be nice to examine sometimes;
-   - If you select _"Generate XY/XZ max proj"_, corresponding projections of BB volumes will be generated and saved as TIFF files in '<i>detectedXY</i>' and '<i>detectedXZ</i>' folders.
+3) Run [s1_detect_BB_BigTrace_single.ijm](https://github.com/UU-cellbiology/extractBasalBodies/blob/main/part1_cells_processing/s1_detect_BB_BigTrace_single.ijm) macro and a parameter dialog will appear. 
+The parameters are [described here](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters).  
+Additional options are:  
+   - If you select _"Extract stacks?"_, the macro will save corresponding detected BB volumes without straightening. It is not necessary for the next steps, but could be nice to examine sometimes;
    - Option _"Show detection (in overlay)"_ will add to the original image ROI circles at the detected BB positions. If you re-save the original image, these circles of detection will be stored (recommended).
 
 After clicking OK, a dialog with the choice of output storage folder will appear. Please select the top **data** folder, as described on [[files and folders structure]] page.  
