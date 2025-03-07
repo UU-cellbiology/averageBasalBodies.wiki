@@ -12,21 +12,20 @@ Additional options are:
    - If you select _"Extract stacks?"_, the macro will save corresponding detected BB volumes without straightening. It is not necessary for the next steps, but could be nice to examine sometimes;
    - Option _"Show detection (in overlay)"_ will add to the original image ROI circles at the detected BB positions. If you re-save the original image, these circles of detection will be stored (recommended).
 
-After clicking OK, a dialog with the choice of output storage folder will appear. Please select the top **data** folder, as described on [[files and folders structure]] page.  
+After clicking OK, a dialog with the choice of output storage folder will appear. Please select the top `all_data_folder` folder, as described [here](https://github.com/UU-cellbiology/extractBasalBodies/wiki/Averaging-of-basal-bodies-per-cell#input-folder-structure).  
 
 **NB:** While this macro is running, it is a good idea to 'leave Fiji and PC alone', i.e. do not perform any other tasks, since it will break the execution of the macro.   
 Sometimes some errors may appear in the _Console_ log window, they can be ignored, the data will be saved.  
 
 ## output 
    
-In the **data** folder (specified in the last step), the macro will create '<i>s1_detected</i>' subfolder,  
+In the `all_data_folder` folder (specified in the last step), the macro will create `s1_detected` subfolder,  
 where it will store .csv files with coordinates of BB central axis in 3D, required for the next step.  
 Filenames would be the same as ROIs names.  
   
-It could be that for some ROIs BB were not detected, check the end of the corresponding generated log file (in _logs_ subfolder).   
-If you selected to save extracted stacks or XY/XZ projections, they will appear in the same subfolder. They can be inspected individually or using [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) plugin.   
+It could be that for some ROIs BBs were not detected, check the end of the corresponding generated log file (in `logs` subfolder).   
 
-If you opted for "_Show detection_", in the initial file circular ROIs should appear in overlay at places/depths of detection. If you re-save this file as tif, they will be stored.  
+If you opted for "_Show detection_", in the initial file circular ROIs should appear in the overlay at places/depths of detection. If you re-save this file as tif, they will be stored.  
 ![detections](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/32b41f0d-8c2b-4a71-b3a3-498035b5de56)
 
-Next is [[Step 2: extracting basal bodies]].
+Next is [[(part 1) Step 2: extracting basal bodies]].
