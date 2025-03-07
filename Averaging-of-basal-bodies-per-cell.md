@@ -99,6 +99,16 @@ all_data_folder
 │   ├── s1_detected
 ...
 ``` 
+The final average volume (per cell) is stored in the `s3_rotated_XY2_avg` folder  
+under the name `proteinName1_proteinName2_decov_00N_final_avg_M.tif`.  
+The number `M` at the end of the filename specifies the final (best) averaging iteration.  
+The csv file `proteinName1_proteinName2_decov_00N_final_avg_M_diam.csv`  
+stores diameter and XY coordinates of the central BB axis (total protein stain channel) along Z.  
+
+The output of intermediate steps in other folders is described  
+in details below.  
+The folder `log` contains logging output of macros.    
+
 Alternatively to batch processing, one can perform
 
 ## Individual steps analysis/description
