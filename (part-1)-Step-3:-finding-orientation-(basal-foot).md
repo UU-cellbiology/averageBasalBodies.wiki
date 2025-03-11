@@ -2,9 +2,10 @@ Again, for this step, make sure that the [Correlescence plugin version >= 0.0.7]
 
 At this point it is assumed that [step 2](https://github.com/UU-cellbiology/extractBasalBodies/wiki/Step-2:-extracting-basal-bodies) was performed and data extracted from BigTrace sits in the `s2_extracted` subfolder inside one `proteinName1_proteinName2_decov_001` folder.
 
-1. Open FIJI and run [s3_find_orientation_batch_scale.ijm](https://github.com/UU-cellbiology/extractBasalBodies/blob/main/part1_cells_processing/s3_find_orientation_batch_scale.ijm) macro. The window with parameter choices is going to appear, where all but one parameter are described [here](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters). The one extra parameter that needs to be specified is <i>Reference channel</i> = the number of the channel with total protein (panExM) stain;  
+Open FIJI and run [s3_find_orientation_batch_scale.ijm](https://github.com/UU-cellbiology/extractBasalBodies/blob/main/part1_cells_processing/s3_find_orientation_batch_scale.ijm) macro. The window with parameter choices is going to appear, where all but one parameter are described [here](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters). The one extra parameter that needs to be specified is <i>Reference channel</i> = the number of the channel with total protein (panExM) stain;  
 
-2. After clicking "OK", the folder chooser dialog will appear. Please select the top **data** folder, as described on [[files and folders structure]] page.  
+After clicking OK, a dialog with the choice of output storage folder will appear.  
+Please select the corresponding `proteinName1_proteinName2_decov_001` folder with tif file and ROIs file, as described [here](https://github.com/UU-cellbiology/extractBasalBodies/wiki/Averaging-of-basal-bodies-per-cell#input-folder-structure).  
 
 **NB:** While this macro is running, it is a good idea to 'leave Fiji and PC alone', i.e. do not perform any other tasks, since it will break the execution of the macro.   
 Sometimes some errors may appear in the _Console_ log window, they can be ignored, the data will be saved.  
