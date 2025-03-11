@@ -104,10 +104,11 @@ under the name `proteinName1_proteinName2_decov_00N_final_avg_M.tif`.
 The number `M` at the end of the filename specifies the final (best) averaging iteration.  
 The csv file `proteinName1_proteinName2_decov_00N_final_avg_M_diam.csv`  
 stores diameter and XY coordinates of the central BB axis (total protein stain channel) along Z.  
+The folder `log` contains logging output of macros.  
+  
 
 The output of intermediate steps in other folders is described  
-in details below.  
-The folder `log` contains logging output of macros.    
+in details below.    
 
 Alternatively to batch processing, one can perform
 
