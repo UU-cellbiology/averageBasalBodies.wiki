@@ -1,9 +1,13 @@
-
-Parameters dialog window looks like:    
+The parameters dialog window for the batch processing looks like:    
   
 ![parameters dialog](https://github.com/user-attachments/assets/c21db036-b507-4f66-802c-4e39c194591f)  
-These are parameters values that were used in our publication.  
-If you want to adjust them for your dataset, please read their description below.  
+These are the main parameters' values that were used in our publication.  
+If you want to adjust them for your dataset, please read their description below. 
+
+Additionally, there is a set of implicit "hardcoded" parameters in each macro,  
+You can find them on the corresponding (steps) description pages.  
+
+
 ### SD of the ring (um)
 represents standard deviation of the point spread function (PSF) of your microscope 
 approximated with a Gaussian. It does not have to be super precise.     
