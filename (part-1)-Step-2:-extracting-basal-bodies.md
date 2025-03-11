@@ -14,9 +14,10 @@ Please select the corresponding `proteinName1_proteinName2_decov_001` folder wit
 
 ## output 
 
-In the `proteinName1_proteinName2_decov_001` folder (specified in the last step), the macro will create `s2_extracted` subfolder.  
-There is `BT_rois` folder inside it with 3D ROIs in [BigTrace format](https://github.com/ekatrukha/BigTrace/wiki/File-format#saving-rois-in-bigtrace-format), used for extraction from the original tif volume.    
-A set of tif files should appear in the **_s2_extracted_** folder with names in the format of `ROINAME_straight.tif`.  
+In the `proteinName1_proteinName2_decov_001` folder (specified in the last step), 
+the macro will create `s2_extracted` subfolder.  
+A set of tif files should appear in this subfolder with names in the format of `ROINAME_straight.tif`.  
+There is an extra `BT_rois` subfolder inside it with 3D ROIs in [BigTrace format](https://github.com/ekatrukha/BigTrace/wiki/File-format#saving-rois-in-bigtrace-format), used for extraction from the original tif volume.    
 
 You can make XY XZ maximum intensity projections of these volumes using [generate_xy_xzyz_proj.ijm](https://github.com/UU-cellbiology/extractBasalBodies/blob/main/part1_cells_processing/generate_xy_xzyz_proj.ijm) macro.  
 
