@@ -36,4 +36,4 @@ In the last dialog, you need to choose an output folder.
 The main output is `final_avg_[iter number].tif` file containing  
 the final averaged volume with the suffix of the iteration having the best (maximum) cross-correlation.   
 
-The last step is the quantification of the shape of the average volume.
+The last step is [[(part 1) Step 5: average BB shape quantification]]
