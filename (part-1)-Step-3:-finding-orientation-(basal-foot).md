@@ -12,12 +12,14 @@ Sometimes some errors may appear in the _Console_ log window, they can be ignore
 
 ## output 
    
-In the folder specified in the last step, the macro will create a new `s3_rotated` subfolder.  
+In the folder specified in the last step, the macro will create a new `s3_rotated_XY[scale]_Z[scale]` subfolder.  
+(if XY or Z scales are equal to 1, these suffixes will be omitted)      
 Inside this subfolder, there would be tiff volumes that are rotated in a way that the detected basal foot is pointing upwards.  
 This data will be used for the next step.  
-To create XY and XZ max projections of these files, you can run **code/generate_xy_xz_proj.ijm** macro.  
+To create XY and XZ max projections of these files, you can run [generate_xy_xzyz_proj.ijm](https://github.com/UU-cellbiology/extractBasalBodies/blob/main/part1_cells_processing/generate_xy_xzyz_proj.ijm) macro.  
 
-In addition to that, the macro will create a **detected** subfolder inside.
+In addition to that, the macro will create a `detected` subfolder inside.    
+ 
 In this folder, for each file there is a 3-channel image, where:  
 - channel 3 contains maximum intensity projection of the reference channel (NOT ROTATED!);
 - channel 2 contains the line marking the detected position of the basal foot;
