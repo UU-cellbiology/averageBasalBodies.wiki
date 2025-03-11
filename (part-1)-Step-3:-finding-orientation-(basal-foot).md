@@ -29,7 +29,6 @@ Here is an example of [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs/w
   
 ![step3_montage](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/cef8f452-a943-4fbd-a07e-f1a4ec1c58c6)  
 
-The next step is Step 4: Averaging.
-
+The next step is [[(part 1) Step 4: averaging BB per cell]].
 
 
