@@ -35,6 +35,7 @@ Next is [[(part 1) Step 2: extracting basal bodies]].
 The macro cycles through provided ROIs and for each of them performs the following.  
 At the initial z-slice of ROI, it crops out a region with the center the same as the ROI center,   
 and the XY size estimated from the [maximum diameter](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters#maximum-diameter-um) parameter (top left panel in the movie below).  
+Only the "total protein stain" channel is used.   
 Let's call it "BB slice".
  
 A "template" Z-stack is made (top middle panel), containing images of concentric circles   
@@ -63,4 +64,8 @@ or the XY shift between adjacent slices exceeds 2*[SD]((https://github.com/UU-ce
 
 As a result, for each ROI macro stores the values of Z slices   
 where the rings were successfully detected + the XY center coordinates +   
-diameter at each slice and max NCC values.
+diameter at each slice and max NCC values.  
+
+ 
+At this stage, we basically determined XYZ coordinates   
+of a centerline of BB.  
