@@ -27,4 +27,34 @@ It could be that for some ROIs BBs were not detected. You can check the end of t
 If you opted for "_Show detection_", in the initial file circular ROIs should appear in the overlay at places/depths of detection. If you re-save this file as tif, they will be stored.  
 ![detections](https://github.com/UU-cellbiology/extractBasalBodies/assets/779131/32b41f0d-8c2b-4a71-b3a3-498035b5de56)
 
-Next is [[(part 1) Step 2: extracting basal bodies]].
+Next is [[(part 1) Step 2: extracting basal bodies]].   
+
+## what happens
+
+The macro cycles through provided ROIs and for each of them performs the following.  
+At the initial z-slice of ROI, it crops out a region with the center the same as the ROI center,   
+and the XY size estimated from the [maximum diameter](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters#maximum-diameter-um) parameter (top left panel in the movie below).  
+Let's call it "BB slice".
+ 
+A "template" Z-stack is made (top middle panel), containing images of concentric circles   
+ranging from the [maximum](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters#maximum-diameter-um) till the minimum diameter.  
+The images of circles are convolved with the 2D Gaussian filter.  
+Its standard deviation is equal to the user-specified [SD of the ring](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters#sd-of-the-ring-um).   
+The minimum diameter is equal to 3*SD, smaller circles after convolution will look the same.  
+
+The macro calculates normalized cross-correlation (CC) between the "BB slice" image  
+and all circles of the "template". Then it looks for the maximum value of CC (bottom plot).  
+The maximum value provides the position of Z-slice in the template that fits "BB slice" the best (diameter).  
+Since CC is also calculated in space, in addition the maximum gives XY coordinates   
+of the center of the ring in the "BB slice" image.   
+
+![detection](https://github.com/user-attachments/assets/6fbc40c2-740c-44d3-8790-ec48a7009524)  
+
+At the top right panel of the movie, one can see a corresponding template  
+image (cyan) shifted according to XY maximum CC position overlayed with   
+the "BB slice" image.   
+These XY coordinates are re-calculated to the frame of the original image.  
+Then the macro goes one slice up (or down) and crops the next ROI   
+with the center being newly determined XY coordinates.   
+The process continues until the end of a stack is reached   
+or the XY shift between adjacent slices exceeds 2*[SD]((https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters#sd-of-the-ring-um)).
