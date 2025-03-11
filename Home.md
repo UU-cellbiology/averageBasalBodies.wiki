@@ -1,8 +1,8 @@
 ## Welcome to the extractBasalBodies wiki!
 
 This repository contains a set of [Fiji](https://fiji.sc/) macros  
-for extraction, averaging and normalization (rescaling) of [basal bodies](https://en.wikipedia.org/wiki/Basal_body) (BB)   
-from [expansion microscopy](https://en.wikipedia.org/wiki/Expansion_microscopy) volumetric datasets.
+for extraction, averaging, normalization (rescaling), and quantification  
+of [basal bodies](https://en.wikipedia.org/wiki/Basal_body) (BB) from [expansion microscopy](https://en.wikipedia.org/wiki/Expansion_microscopy) volumetric datasets.
 
 ***
 
