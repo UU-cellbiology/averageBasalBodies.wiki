@@ -122,3 +122,4 @@ In this case you can run each step on a single `proteinName1_proteinName2_decov_
 * [[(part 1) Step 2: extracting basal bodies]]
 * [[(part 1) Step 3: finding orientation (basal foot)]]
 * [[(part 1) Step 4: averaging BB per cell]]
+* [[(part 1) Step 5: average BB shape quantification]]
