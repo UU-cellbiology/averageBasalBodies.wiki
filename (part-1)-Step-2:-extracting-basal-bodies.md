@@ -1,5 +1,4 @@
-For this step, make sure that you have [GNU Octave](https://octave.org/) on the PC and   
-the [BigTrace plugin version >= 0.3.9](https://github.com/ekatrukha/BigTrace/wiki/How-to-install-plugin) is installed on your FIJI. 
+For this step, make sure that you have the [BigTrace plugin version >= 0.5.1](https://github.com/ekatrukha/BigTrace/wiki/How-to-install-plugin) is installed on your FIJI. 
 
 ## part 1, making BigTrace ROIs
 
