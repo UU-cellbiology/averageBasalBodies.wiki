@@ -22,4 +22,4 @@ You can make XY XZ maximum intensity projections of these volumes using [generat
 
 These files (or generated max projections) can be inspected individually or using [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) plugin.   
 
-Next step is [[(part 1) Step 3: finding orientation (basal foot))]]
+Next step is [[(part 1) Step 3: finding orientation (basal foot)]]
