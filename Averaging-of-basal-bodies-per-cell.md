@@ -114,6 +114,9 @@ Alternatively to batch processing, one can perform
 
 ## Individual steps analysis/description
 
+In this case you can run each step on a single `proteinName1_proteinName2_decov_001`  
+(or any other name) folder.  
+
 * [[(part 1) Step 0: auto ROIs generation]]
 * [[(part 1) Step 1: detecting basal bodies (BB) in 3D]] 
 * [[(part 1) Step 2: extracting basal bodies]]
