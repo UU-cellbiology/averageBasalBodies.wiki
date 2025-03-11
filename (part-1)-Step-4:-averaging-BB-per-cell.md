@@ -14,7 +14,7 @@ We will load tiff files from the folder. The choice of low/high memory
 depends on the available RAM, if it can fit all files.  
 
 After clicking OK a new folder-choosing dialog will appear,  
-you need to select `s3_rotated_XY[scale]_Z[scale]_` folder from the previous steps,  
+you need to select `s3_rotated_XY[scale]_Z[scale]` folder from the previous steps,  
 containing straightened and aligned tif volumes.   
 
 After that iterative averaging parameters need to be specified:   
