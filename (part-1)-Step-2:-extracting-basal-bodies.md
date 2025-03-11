@@ -23,4 +23,12 @@ You can make XY XZ maximum intensity projections of these volumes using [generat
 
 These files (or generated max projections) can be inspected individually or using [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) plugin.   
 
-Next step is [[(part 1) Step 3: finding orientation (basal foot)]]
+Next step is [[(part 1) Step 3: finding orientation (basal foot)]]   
+
+## what happens   
+
+In the previous step we had XYZ centerline coordinates of all detected BBs.   
+The macro converts each of them to the [linetrace](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) 3D ROI of Bigtrace.  
+And saves them in the corresponding [BigTrace format](https://github.com/ekatrukha/BigTrace/wiki/File-format#saving-rois-in-bigtrace-format).   
+It looks like:  
+
