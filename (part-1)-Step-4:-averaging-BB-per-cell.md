@@ -18,7 +18,7 @@ you need to select `s3_rotated_XY[scale]_Z[scale]_` folder from the previous ste
 containing straightened and aligned tif volumes.   
 
 After that iterative averaging parameters need to be specified:   
-![averaging parameters](https://github.com/user-attachments/assets/57291a56-4d10-441b-9986-98e7d9f0779a)
+![averaging parameters](https://github.com/user-attachments/assets/57291a56-4d10-441b-9986-98e7d9f0779a)   
 where:
 - first parameter specifies the alignment channel;
 - second option defines how volumes are aligned for the first, initial template/iteration;
