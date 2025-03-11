@@ -61,7 +61,7 @@ the description of parameters is provided at [[(part 1) Processing parameters]] 
 Next, a folder chooser dialog will prompt you to select the main `all_data_folder` location.  
 Next, another folder chooser dialog will ask for the folder with code/macro (`part1_cells_processing`) 
 location on the hard drive.   
-It can take considerable time to run an analysis (around one hour per z-stack or so).  
+It can take considerable time to run an analysis (around one hour per z-stack or more).  
 It is not recommended to use the PC during the run, since you can break the process.  
 During execution, some errors may appear in the Console window, but they can be ignored.  
 If analysis continues to run, it should be ok :)   
