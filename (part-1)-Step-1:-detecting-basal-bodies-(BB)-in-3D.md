@@ -50,7 +50,7 @@ The maximum value provides the position of Z-slice in the template that fits "BB
 Since CC is also calculated in space, in addition, the maximum gives XY coordinates   
 of the center of the ring in the "BB slice" image.   
 
-![detection](https://github.com/user-attachments/assets/6fbc40c2-740c-44d3-8790-ec48a7009524)  
+![detection](https://github.com/user-attachments/assets/08d545ba-0522-471c-a4fb-1b2fc469f220)   
 
 At the top right panel of the movie, one can see a corresponding template  
 image (cyan) shifted according to XY maximum NCC position overlayed with   
