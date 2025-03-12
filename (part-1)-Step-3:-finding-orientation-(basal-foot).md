@@ -31,4 +31,26 @@ Here is an example of [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs/w
 
 The next step is [[(part 1) Step 4: averaging BB per cell]].
 
+## what happens
 
+First, macro takes only total protein stain channel z-stack  
+and builds its XY maximum projection (image below, left).   
+To get rig of background and enhance lines, we apply [tubeness filter](https://imagej.net/plugins/tubeness) (FIJI)   
+with the sigma equal to the [XY SD of the PSF](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Processing-parameters#sd-of-the-ring-um) (image below, right).   
+![xy max proj and tubeness filtered](https://github.com/user-attachments/assets/6c8f5a04-1968-4960-b6f5-9f80d1eba402)   
+Next, we determine the center and diameter of the ring   
+using [the same procedure](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Step-1:-detecting-basal-bodies-(BB)-in-3D#what-happens) as in step 1.   
+Then we create a template of radial line segments with an angle step of 1 degree.  
+They emanate from the center with a starting point outside of the ring image,   
+spanning outwards for half the ring diameter (image below, top middle panel).  
+It is a way to simulate the appearance of basal feet.    
+We calculate the maximum of the normalized cross-correlation (NCC) between the images  
+of line segments and tubeness filtered ring image, excluding any spatial shift (bottom panel).   
+
+![basal feet determintation](https://github.com/user-attachments/assets/9103bd7a-3347-4f9a-ba02-750c34b2aeec)   
+This gives us the angle of basal feet.   
+The volumes are rescaled by provided factors and rotated in a way,  
+so the basal feet points upwards.  
+
+ 
+  
