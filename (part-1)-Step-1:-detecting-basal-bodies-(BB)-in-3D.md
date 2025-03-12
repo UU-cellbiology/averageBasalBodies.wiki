@@ -68,4 +68,4 @@ diameter at each slice and max NCC values.
 
  
 At this stage, we basically determined XYZ coordinates   
-of a centerline of BB.  
+of the BB's centerline.  
