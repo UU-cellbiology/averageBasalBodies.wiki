@@ -11,3 +11,8 @@ Select a folder where the average volume (per cell) tif file is stored.
 
 The macro creates a csv file with the same name as tif, containing  
 diameter and XY center coordinates of the BB (total protein channel).
+
+## what happens  
+
+Each slice of the final average image is fitted to the concentric circles template   
+in the same way as it is described in [step 1](https://github.com/UU-cellbiology/extractBasalBodies/wiki/(part-1)-Step-1:-detecting-basal-bodies-(BB)-in-3D#what-happens).
