@@ -36,4 +36,16 @@ In the last dialog, you need to choose an output folder.
 The main output is `final_avg_[iter number].tif` file containing  
 the final averaged volume with the suffix of the iteration having the best (maximum) cross-correlation.   
 
-The last step is [[(part 1) Step 5: average BB shape quantification]]
+The last step is [[(part 1) Step 5: average BB shape quantification]]   
+
+## what happens  
+
+Using "total protein" staining as a reference channel,  
+at the initial step (iteration 0) the plugin creates a reference "template" image  
+as an average of all input images. Images are positioned so their centers are aligned  
+and padded with zeros.  
+After that, it will iteratively register input images to this average.  
+Once it is done, a new average is built with updated positions (iteration 1)  
+and the cycle continues until user-specified number of iterations is reached.  
+The movie below shows evolutions of the updated average.   
+![averaging illustration](https://github.com/user-attachments/assets/dacdb091-e9ca-4a63-ab44-b4faf75ed8d5)
