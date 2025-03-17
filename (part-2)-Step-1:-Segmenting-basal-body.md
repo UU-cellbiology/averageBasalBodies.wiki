@@ -52,7 +52,7 @@ along the Z-axis are marked with horizontal lines (see below, right panel).
 
 ![YZ maxproj (left), gradient and marked maxima (right)](https://github.com/user-attachments/assets/aa2cdd99-fd09-49c9-a91b-024cb68af013)   
 
-## cleaning BB marks
+## cleaning BB Z-marks
 
 For each tif stack there would be an extra csv file with a `_marks` suffix.   
 In this file there are two columns, a sequential number of the gradient image intensity maximum     
