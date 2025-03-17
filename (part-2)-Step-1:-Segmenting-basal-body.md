@@ -48,12 +48,14 @@ The most important output is located in the new `BB_marks` subfolder.
 It contains YZ maximum intensity projections (`_YZ_max` suffix) and   
 their gradient images (`_YZ_edge` suffix).   
 On the gradient image the detected intensity maximum positions   
-along the Z-axis are marked with horizontal lines (see below, tight panel).  
+along the Z-axis are marked with horizontal lines (see below, right panel).  
 
 ![YZ maxproj (left), gradient and marked maxima (right)](https://github.com/user-attachments/assets/aa2cdd99-fd09-49c9-a91b-024cb68af013)   
 
+## cleaning BB marks
+
 For each tif stack there would be an extra csv file with a `_marks` suffix.   
-In this file there are two columns, a sequential number of a maximum   
+In this file there are two columns, a sequential number of the gradient image intensity maximum     
 (shown on the image above) and its position along Z-axis in pixels.   
 
 For the example above, it looks like:   
@@ -67,6 +69,17 @@ For the example above, it looks like:
 |6|290|
 |7|357|
 |8|374|
- 
 
+For the following step, it is required to edit this `csv` file   
+and leave only the positions corresponding to the top (in the shown orientation),   
+and the beginning and the end of the transition zone.   
+For the example shown below those are marks #2, #5 and #6.  
+So the edited `_marks.csv` should look like:  
+| | |
+|---|---|
+|2|126|
+|5|235|
+|6|290|   
 
+This needs to be done for all `csv` files before proceeding  
+to the [[(part 2) Step 2: Segmentation verification]]. 
