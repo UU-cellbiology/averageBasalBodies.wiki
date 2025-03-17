@@ -42,7 +42,19 @@ The macro will create an `a2_verification` subfolder in the output folder.
 Inside, it will make a `BB_marks` subfolder. It contains maximum intensity YZ   
 projections with "marks" of BB and transition zone in Z (horizontal lines)   
 and determined Y diameter (vertical lines).   
-![marks](https://github.com/user-attachments/assets/d1d51b35-004b-4dc9-a031-e3a1f494063b)
+![marks](https://github.com/user-attachments/assets/d1d51b35-004b-4dc9-a031-e3a1f494063b)   
 These are helpful visual verifications of the final "scale marks".   
 
+In the additional `rescaleZ` folder located YZ maximum projections   
+where the height of BB and transition zone were adjusted by correcting scales  
+(normalized by the average corresponding height).   
+
+The most important output is in the `summary_XYZ_scales.csv` file.  
+It contains Z-"marks" positions of the BB's top, bottom, and a boundary   
+of the transition zone. Using these values, the heights of BB and transition zone  
+are calculated (`ZSize1` and `Zsize2` colums) and corresponding correcting scales (`ZScale1` and `ZScale2`).   
+The same normalization and "scale correction" procedure is applied to the BB diameters 
+along the X and Y axes (`XSize` and `YSize`), with correcting scales `XScale` and `YScale`.   
+
+Calculated data is used in the next [[(part 2) Step 3: Rescaling shapes]].
 
