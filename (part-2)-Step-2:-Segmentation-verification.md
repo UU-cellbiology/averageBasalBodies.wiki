@@ -50,10 +50,10 @@ where the height of BB and transition zone were adjusted by correcting scales
 (normalized by the average corresponding height).   
 
 The most important output is in the `summary_XYZ_scales.csv` file.  
-It contains Z-"marks" positions of the BB's top, bottom, and a boundary   
+It contains Z-"marks" positions of the BB's top, bottom, and boundary  
 of the transition zone. Using these values, the heights of BB and transition zone  
 are calculated (`ZSize1` and `Zsize2` colums) and corresponding correcting scales (`ZScale1` and `ZScale2`).   
-The same normalization and "scale correction" procedure is applied to the BB diameters 
+The same normalization and "scale correction" procedure is applied to the BB diameters  
 along the X and Y axes (`XSize` and `YSize`), with correcting scales `XScale` and `YScale`.   
 
 Calculated data is used in the next [[(part 2) Step 3: Rescaling shapes]].
