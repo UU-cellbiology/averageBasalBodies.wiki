@@ -18,8 +18,8 @@ In the `proteinName1_proteinName2_decov_001` folder (specified in the last step)
 the macro will create `s2_extracted` subfolder.  
 A set of tif files should appear in this subfolder with names in the format of `ROINAME_straight.tif`.   
 Those are "straightened" versions of each BB.  
-Notice, that the voxel size it this case is isotropic,   
-i.e. Z-step becomes equal to XY pixel size.  
+Notice, that the voxel size of these volumes **becomes isotropic**,   
+i.e. Z-step is equal to XY pixel size.  
 There is an extra `BT_rois` subfolder inside it with 3D ROIs in [BigTrace format](https://github.com/ekatrukha/BigTrace/wiki/File-format#saving-rois-in-bigtrace-format), used for extraction from the original tif volume.    
 
 You can make XY XZ maximum intensity projections of these volumes using [generate_xy_xzyz_proj.ijm](https://github.com/UU-cellbiology/extractBasalBodies/blob/main/part1_cells_processing/generate_xy_xzyz_proj.ijm) macro.  
