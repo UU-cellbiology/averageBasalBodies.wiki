@@ -45,6 +45,7 @@ For that, we use the [rotation minimizing frame](https://www.microsoft.com/en-us
 
 Once the pipe is constructed, it is possible to "straighten"   
 volumetric intensity data inside it using the specific [BigTrace function](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten).  
+The details on geometry behind it and intensity interpolation are provided [here](https://github.com/ekatrukha/BigTrace/wiki/ROI-shape-interpolation#sampling-voxels-intensity-for-the-curve-like-rois). 
 
 ![unbend](https://github.com/user-attachments/assets/62b0d2b9-9e80-4b32-8b62-99c4e1e614f3)
 
