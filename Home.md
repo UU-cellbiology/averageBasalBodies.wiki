@@ -6,7 +6,7 @@ of [basal bodies](https://en.wikipedia.org/wiki/Basal_body) (BB) from [expansion
 
 ***
 
-This workflow corresponds to the manuscript:
+This workflow corresponds to the manuscript:  
 **"Microtubule organization and molecular architecture of ciliary basal bodies in multiciliated airway cells"**
 van Grinsven et al., to be published.
 
