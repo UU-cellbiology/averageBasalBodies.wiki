@@ -6,10 +6,11 @@ of [basal bodies](https://en.wikipedia.org/wiki/Basal_body) (BB) from [expansion
 
 ***
 
-This workflow corresponds to the published manuscript:  
-_Name of the manuscript and link_
+This workflow corresponds to the manuscript:
+**"Microtubule organization and molecular architecture of ciliary basal bodies in multiciliated airway cells"**
+van Grinsven et al., to be published.
 
-The raw input data is available here (_link to data_).
+The raw input data will soon be available.
 
 **NB:** First, make sure that the [[required software and plugins]] are installed.
 
