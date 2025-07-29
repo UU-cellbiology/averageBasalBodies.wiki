@@ -1,4 +1,4 @@
-## Welcome to the extractBasalBodies wiki!
+## Welcome to the averageBasalBodies wiki!
 
 This repository contains a set of [Fiji](https://fiji.sc/) macros  
 for extraction, averaging, normalization (rescaling), and quantification  
