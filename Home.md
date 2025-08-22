@@ -28,5 +28,9 @@ The whole workflow is split into three parts:
 2) [[Normalization (rescaling) of averages among cell]]
 3) [[Quantification of proteins localizations]]
 
+***
+<img width="822" height="430" alt="workflow" src="https://github.com/user-attachments/assets/2abddc35-c12a-436f-9ce9-2d6aaf3f489e" />
+
+
 
 
