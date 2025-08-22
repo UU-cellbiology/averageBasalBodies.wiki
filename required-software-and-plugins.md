@@ -12,6 +12,7 @@ Macros require the following plugins to be installed:
 * [AveragingND](https://github.com/ekatrukha/AveragingND) version 0.1.0
 * [FeatureJ](https://imagescience.org/meijering/software/featurej/) version 2.0.0
 * [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) version >= 0.1.0 (optional, for the inspection of tiff files)
+* [Radial Profile Angle](http://questpharma.u-strasbg.fr/html/radial-profile-ext.html) or take jar [from here](https://github.com/UU-cellbiology/averageBasalBodies/tree/main/part3_quantifications/RadialProfileAngle)
 
 For the optional initial automatic ROIs detection at [[(part 1) Step 0: auto ROIs generation]],  
 we gonna need [multi-template matching plugin](https://imagej.net/plugins/multi-template-matching#installation)  
