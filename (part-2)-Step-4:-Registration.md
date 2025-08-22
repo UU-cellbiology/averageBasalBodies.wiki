@@ -6,6 +6,10 @@ Open in FIJI script editor [a4_average.ijm](https://github.com/UU-cellbiology/ex
 
 It has [an optional part](https://github.com/UU-cellbiology/extractBasalBodies/blob/31b30574f1d443c302b1fbda6cd288e0170900d3/part2_process_averages/a4_average.ijm#L16) for the registration of non-rescaled volumes that can be commented out.   
 
+The final average of averaged shape of NHS/total protein stain   
+was fitted again to find XY coordinates of the centerline using [a4c_estimate_center.ijm](https://github.com/UU-cellbiology/averageBasalBodies/blob/main/part2_process_averages/a4c_estimate_center.ijm) macro.   
+These coordinates are used in the part3 (quantification) workflow.  
+
 ## input
 
 The input are volumes in the `a3_rescaling/rescaled` folder generated at the [previous step](https://github.com/UU-cellbiology/extractBasalBodies/wiki/%28part-2%29-Step-3%3A-Rescaling-shapes).   
