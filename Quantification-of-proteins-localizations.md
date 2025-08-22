@@ -1,0 +1,11 @@
+This part quantifies protein distributions in the final averaged and registered stacks.
+
+To generate intensity plot profiles along the center-to-periphery and longitudinal basal body axis  
+we used [Macro-RadialPlotProfile_single.ijm](https://github.com/UU-cellbiology/averageBasalBodies/blob/main/part3_quantifications/Macro-RadialPlotProfile_single.ijm). It uses XY coordinates obtained at the end of [the last part](https://github.com/UU-cellbiology/averageBasalBodies/wiki/(part-2)-Step-4:-Registration).   
+
+In the batch mode, it can be run using [Macro-RadialPlotProfile_batch.ijm](https://github.com/UU-cellbiology/averageBasalBodies/blob/main/part3_quantifications/Macro-RadialPlotProfile_batch.ijm)  
+and it needs to be provided with the `a4_averaged/rescaled_avrg/registered` folder as an input.  
+
+The (radial-cylindrical) intensity profiles are stored as `csv` files  
+and later automatically quantified using [FWHM_generator_allfiles_V5_annotated.py](https://github.com/UU-cellbiology/averageBasalBodies/blob/main/part3_quantifications/FWHM_generator_allfiles_V5_annotated.py) python script.
+
