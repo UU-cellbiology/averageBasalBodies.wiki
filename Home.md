@@ -29,7 +29,8 @@ The whole workflow is split into three parts:
 3) [[Quantification of proteins localizations]]
 
 ***
-<img width="822" height="430" alt="workflow" src="https://github.com/user-attachments/assets/2abddc35-c12a-436f-9ce9-2d6aaf3f489e" />
+<img width="1030" height="545" alt="workflow" src="https://github.com/user-attachments/assets/120b3334-e241-4b14-99a8-08401f158009" />
+
 
 
 
