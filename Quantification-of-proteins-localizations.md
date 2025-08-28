@@ -9,5 +9,5 @@ You would need to install ImageJ's "Radial Profile Angle" plugin for this part,
 available at [the original site](http://questpharma.u-strasbg.fr/html/radial-profile-ext.html) or in [our backup](https://github.com/UU-cellbiology/averageBasalBodies/tree/main/part3_quantifications/RadialProfileAngle).
 
 The (radial-cylindrical) intensity profiles are stored as `csv` files  
-and later automatically quantified using [FWHM_generator_allfiles_V5_annotated.py](https://github.com/UU-cellbiology/averageBasalBodies/blob/main/part3_quantifications/FWHM_generator_allfiles_V5_annotated.py) python script.
+and later maxima positions and FWHM are automatically quantified using [maxima_quantification.ijm](https://github.com/UU-cellbiology/averageBasalBodies/blob/main/part3_quantifications/maxima_quantification.ijm) macro.
 
