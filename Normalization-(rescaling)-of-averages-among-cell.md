@@ -1,5 +1,8 @@
 The second part of the workflow "normalizes" shapes of average BB volume images (per cell)  
-built during the previous part.   
+built during the previous part (see illustration below).   
+
+<img width="1055" height="281" alt="part2" src="https://github.com/user-attachments/assets/61ea54e1-dcaa-4e34-897d-f0e0422e13f6" />
+   
 
 The reason is that per cell, average BB images are distorted by   
 slightly varying ExM factors and intracellular variability.   
