@@ -1,4 +1,5 @@
-This first part of the workflow calculates averages of basal bodies per volume (cell). 
+This first part of the workflow calculates averages of basal bodies per volume (cell surface). See the illustration below.   
+<img width="1054" height="288" alt="part1" src="https://github.com/user-attachments/assets/ceb22e07-ad08-4250-b99a-78e5c3052834" />
 
 For this part, we would need the contents of [part1_cells_processing](https://github.com/UU-cellbiology/extractBasalBodies/tree/main/part1_cells_processing) folder.  
 Please download all macro files and store them in some folder on a hard drive.    
