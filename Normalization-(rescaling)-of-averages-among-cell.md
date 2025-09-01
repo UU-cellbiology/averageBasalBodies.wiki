@@ -23,7 +23,8 @@ be run in a "fully automated" manner.
 ### output folders
 
 The output of this part is stored in a new separate "averaging" folder.  
-It has the following structure:
+It has the following structure:  
+(`averaged_data_folder` corresponds to the `Figure4/averaged_data_folder` in the provided dataset)
 ```md
 averaged_data_folder
 ├── a1_measure
