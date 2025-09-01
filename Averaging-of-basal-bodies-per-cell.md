@@ -29,8 +29,6 @@ all_data_folder
 │   └── RoiSetAnyName.zip
 ...
 ``` 
-* First of all, it is important that there are **no spaces** in all folder names and filenames.  
-Please substitute them with underscores.
 * The main `all_data_folder` (can have any name) contains multiple folders. Each folder corresponds to a single image (Z-stack).  
 * Inside this folder should be only two files: 
    * TIF file with the multichannel Z-stack (any filename); 
