@@ -15,6 +15,7 @@ We are going to start with
 There is a special requirement on how the input data should be organized.  
 ### input folder structure
 You need to make the following folder structure:  
+(`all_data_folder` in the provided data corresponds to `Figure4/part1_cells_processing`)  
 ```md
 all_data_folder
 ├── proteinName1_proteinName2_decov_001
