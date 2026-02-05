@@ -8,7 +8,7 @@ To run the workflow, first you need to install:
 Macros require the following plugins to be installed: 
 
 * [Correlescence](https://github.com/UU-cellbiology/Correlescence/wiki/How-to-install-plugin) version 0.0.7
-* [BigTrace](https://github.com/ekatrukha/BigTrace) version 0.5.2 or above 0.8.3
+* [BigTrace](https://github.com/ekatrukha/BigTrace) version either between 0.5.2 and 0.6.0 or above 0.8.3
 * [AveragingND](https://github.com/ekatrukha/AveragingND) version 0.1.0
 * [FeatureJ](https://imagescience.org/meijering/software/featurej/) version 2.0.0
 * [UnequalTiffs](https://github.com/ekatrukha/UnequalTiffs) version >= 0.1.0 (optional, for the inspection of tiff files)
