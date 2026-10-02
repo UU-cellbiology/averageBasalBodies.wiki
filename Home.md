@@ -8,9 +8,13 @@ of [basal bodies](https://en.wikipedia.org/wiki/Basal_body) (BB) from [expansion
 
 This workflow corresponds to the manuscript:  
 **"Microtubule organization and molecular architecture of ciliary basal bodies in multiciliated airway cells"**  
-van Grinsven et al., [preprint link](https://www.biorxiv.org/content/10.1101/2025.09.04.674302v1)
+van Grinsven et al., _Current Biology_ 2026 [PubMed link](https://pubmed.ncbi.nlm.nih.gov/42019505/).  
+The version used in the manuscript is [0.0.2](https://github.com/UU-cellbiology/averageBasalBodies/releases/tag/0.0.2)   
+The paper's raw input data is available via [link](https://public.yoda.uu.nl/science/UU01/R1MHVT.html).
+ 
+Higher version numbers contain bug fixes and optimizations.   
+Please use the most recent one for your analysis. 
 
-The raw input data is available via [link](https://public.yoda.uu.nl/science/UU01/R1MHVT.html).
 
 **NB:** First, make sure that the [[required software and plugins]] are installed.
 
