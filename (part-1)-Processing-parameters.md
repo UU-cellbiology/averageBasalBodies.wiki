@@ -1,6 +1,6 @@
 The parameters dialog window for the batch processing looks like:    
   
-![parameters dialog](https://github.com/user-attachments/assets/c21db036-b507-4f66-802c-4e39c194591f)  
+![parameters dialog](https://github.com/user-attachments/assets/b7aedc5a-821d-40e4-9162-e3677565911d)  
 These are the main parameters' values that were used in our publication.  
 If you want to adjust them for your dataset, please read their description below. 
 
@@ -34,14 +34,12 @@ The circles images will be used to find position and diameter of BB ring cross-s
 Smaller values of this parameter provide more precise detection at the expense of longer computational time.   
 Again, it is provided in scaled units. 
 
-### Diameter of extraction (px)   
-
-**NB:** this parameter is specified in pixels (XY pixels).   
-Since stained proteins could localize outside the BB ring, we need to decide, how much area around BB we should extract.  
-This parameter specifies the diameter of the tube around the BB centerline, that is going to be extracted  
-from the original volumetric data.   
-So it is defined by the "furthest from the center" possible localization of proteins of interest.   
-A rough initial estimate could be given by 2*maximum diameter / XY pixel size.  
+### Extraction diameter coeff   
+Since stained proteins could localize outside the BB ring, we need to decide how much area around the BB we should extract.  
+From [detection stage](https://github.com/UU-cellbiology/averageBasalBodies/wiki/(part-1)-Step-1:-detecting-basal-bodies-(BB)-in-3D) we take information about maximum diameter for each BB.   
+Then we take the maximum value of all of them and multiply by this coefficient   
+and we get the "diameter of extraction", i.e. the final diameter of pipe around BB that is extracted.    
+In older versions (0.0.2) it used to be a single **Diameter of extraction (px)** in pixels.   
 
 ### Rescale factors in XY and Z 
 
