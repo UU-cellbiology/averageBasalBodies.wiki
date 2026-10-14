@@ -39,6 +39,8 @@ Since stained proteins could localize outside the BB ring, we need to decide how
 From [detection stage](https://github.com/UU-cellbiology/averageBasalBodies/wiki/(part-1)-Step-1:-detecting-basal-bodies-(BB)-in-3D) we take information about maximum diameter for each BB.   
 Then we take the maximum value of all of them and multiply by this coefficient   
 and we get the "diameter of extraction", i.e. the final diameter of pipe around BB that is extracted.    
+In the batch mode macro, the max of max diameter is estimated automatically,    
+bu using the output of [s1b_statistics_BB_.ijm](https://github.com/UU-cellbiology/averageBasalBodies/blob/main/part1_cells_processing/s1b_statistics_BB_.ijm) macro.  
 In older versions (0.0.2) it used to be a single **Diameter of extraction (px)** in pixels.   
 
 ### Rescale factors in XY and Z 
